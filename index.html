@@ -3,31 +3,44 @@
 <head>
 <meta charset="UTF-8" />
 <link rel="icon" type="image/jpeg" href="/hd5.jpeg" />
-<link rel="apple-touch-icon" href="/hd5.jpeg" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Joy Guru Dev Ashram Birbhum Sangat</title>
-<meta name="description" content="Joy Guru Dev Ashram Birbhum Sangat – A sacred spiritual center in Birbhum, West Bengal dedicated to devotion, satsang and seva." />
-<meta name="keywords" content="Joy Guru Dev Ashram, Birbhum Sangat, Satsang, Ashram Birbhum, Spiritual Center West Bengal" />
-<meta name="author" content="Joy Guru Dev Ashram Birbhum Sangat" />
-<meta name="robots" content="index, follow" />
-<link rel="canonical" href="https://joy-guru-dev-ashram-birbhum-sangat-dusky.vercel.app/" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://joy-guru-dev-ashram-birbhum-sangat-dusky.vercel.app/" />
-<meta property="og:title" content="Joy Guru Dev Ashram Birbhum Sangat" />
-<meta property="og:description" content="A sacred spiritual center in Birbhum dedicated to devotion, satsang and seva." />
-<meta property="og:image" content="https://joy-guru-dev-ashram-birbhum-sangat-dusky.vercel.app/hd5.jpeg" />
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Joy Guru Dev Ashram Birbhum Sangat" />
-<meta name="twitter:description" content="A sacred spiritual center in Birbhum dedicated to devotion, satsang and seva." />
-<meta name="twitter:image" content="https://joy-guru-dev-ashram-birbhum-sangat-dusky.vercel.app/hd5.jpeg" />
+<meta name="description" content="Joy Guru Dev Ashram Birbhum Sangat – Birbhum er ek pavitra ashram, bhakti, satsang o sebar kendra." />
 <meta name="theme-color" content="#7c2d12" />
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ReligiousOrganization","name":"Joy Guru Dev Ashram Birbhum Sangat","url":"https://joy-guru-dev-ashram-birbhum-sangat-dusky.vercel.app","logo":"https://joy-guru-dev-ashram-birbhum-sangat-dusky.vercel.app/hd5.jpeg","description":"A sacred spiritual center in Birbhum, West Bengal dedicated to devotion, satsang and seva.","address":{"@type":"PostalAddress","addressLocality":"Birbhum","addressRegion":"West Bengal","addressCountry":"IN"}}
-</script>
-<link rel="stylesheet" crossorigin href="/assets/index-DUxJet01.css">
+<style>
+#om-banner{text-align:center;padding:18px 14px 14px;background:#fff7ed;color:#7c2d12;position:relative;z-index:9999}
+#om-banner .om{font-size:64px;line-height:1}
+#om-banner .name{font-size:22px;font-weight:700;margin-top:6px;line-height:1.3}
+#om-banner .desc{font-size:15px;margin-top:8px;line-height:1.5;color:#9a3412}
+</style>
 </head>
 <body>
+<div id="om-banner">
+<div class="om">ॐ</div>
+<div class="name">Joy Guru Dev Ashram<br>Birbhum Sangat</div>
+<div class="desc">Birbhum er ek pavitra ashram, bhakti, satsang o sebar kendra.<br>Sobar jonno shanti o adhyatmik sadhonar sthan.</div>
+</div>
 <div id="root"></div>
-<script type="module" crossorigin src="/assets/index-B8g381Xc.js"></script>
+<script>
+function cleanText(){
+  document.querySelectorAll('body *:not(#om-banner):not(#om-banner *)').forEach(function(el){
+    el.childNodes.forEach(function(n){
+      if(n.nodeType===3 && /Anukulchandra|Thakur/i.test(n.textContent)){
+        n.textContent=n.textContent.replace(/Sri Sri Thakur Anukulchandra/gi,'').replace(/Thakur Anukulchandra/gi,'').replace(/Anukulchandra/gi,'');
+      }
+    });
+  });
+}
+new MutationObserver(cleanText).observe(document.body,{childList:true,subtree:true});
+fetch('/__old-home').then(function(r){return r.text()}).then(function(html){
+  var doc=new DOMParser().parseFromString(html,'text/html');
+  doc.querySelectorAll('link[rel="stylesheet"]').forEach(function(l){
+    var n=document.createElement('link');n.rel='stylesheet';n.href=l.getAttribute('href');document.head.appendChild(n);
+  });
+  doc.querySelectorAll('script[src]').forEach(function(s){
+    var n=document.createElement('script');n.type='module';n.src=s.getAttribute('src');document.body.appendChild(n);
+  });
+});
+</script>
 </body>
 </html>
