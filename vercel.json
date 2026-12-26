@@ -1,0 +1,32 @@
+{
+  "rewrites": [
+    {
+      "source": "/assets/:path*",
+      "destination": "https://joy-guru-dev-ashram-birbhum-sangat.vercel.app/assets/:path*"
+    },
+    {
+      "source": "/:file(hd[0-9]+\\.jpeg)",
+      "destination": "https://joy-guru-dev-ashram-birbhum-sangat.vercel.app/:file"
+    },
+    {
+      "source": "/favicon.svg",
+      "destination": "https://joy-guru-dev-ashram-birbhum-sangat.vercel.app/favicon.svg"
+    },
+    {
+      "source": "/icons.svg",
+      "destination": "https://joy-guru-dev-ashram-birbhum-sangat.vercel.app/icons.svg"
+    },
+    {
+      "source": "/robots.txt",
+      "destination": "https://joy-guru-dev-ashram-birbhum-sangat.vercel.app/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "destination": "https://joy-guru-dev-ashram-birbhum-sangat.vercel.app/sitemap.xml"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
