@@ -1,8 +1,12 @@
 {
   "rewrites": [
     {
-      "source": "/:path*",
-      "destination": "https://joy-guru-dev-ashram-birbhum-sangat.vercel.app/:path*"
+      "source": "/",
+      "destination": "https://joy-guru-dev-ashram-birbhum-sangat.vercel.app/"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "https://joy-guru-dev-ashram-birbhum-sangat.vercel.app/$1"
     }
   ]
 }
