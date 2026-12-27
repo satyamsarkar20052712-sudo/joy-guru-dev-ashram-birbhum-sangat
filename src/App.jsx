@@ -396,7 +396,7 @@ function HeroSlider({ go }) {
           <div className="hero-txt">
             <h1 className="shimmer">{t}</h1>
             <p>{s}</p>
-        <p>Birbhum Sangat-er bhakto-der jonno satsang, seva o naam-simran-er pobitro kendro.</p>
+        <p>Joy Guru Dev Ashram Birbhum Sangat er official website. Satsang, utsab, ashram er khobor, chobi, thikana o jogajog er tottho ekhane paben. Sokol bhakto o dorshonarthi-der sador amontron, asun satsang o seva-r madhyome Guru-charone nijeke samarpan kori. Sainthia, Nabagram, Birbhum.</p>
         <button className="btn" onClick={() => go(p)}>
               Discover More
             </button>
