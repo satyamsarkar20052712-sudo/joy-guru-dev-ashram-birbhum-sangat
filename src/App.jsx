@@ -396,7 +396,8 @@ function HeroSlider({ go }) {
           <div className="hero-txt">
             <h1 className="shimmer">{t}</h1>
             <p>{s}</p>
-            <button className="btn" onClick={() => go(p)}>
+        <p>Birbhum Sangat-er bhakto-der jonno satsang, seva o naam-simran-er pobitro kendro.</p>
+        <button className="btn" onClick={() => go(p)}>
               Discover More
             </button>
           </div>
