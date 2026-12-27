@@ -1064,7 +1064,7 @@ export default function App() {
 
       <header className="nav">
         <div className="logo" onClick={() => go("home")}>
-          <span>🔱</span>
+        <img src="/IMG-20261227-WA3966.jpg" alt="logo" style={{width:44,height:44,borderRadius:"50%"}} />
           <div>
             <b>Jai Gurudev</b>
             <small>Adhyatmik Sansthan</small>
