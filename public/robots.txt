@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://joy-guru-dev-ashram-birbhum-sangat.vercel.app/sitemap.xml
+
+Sitemap: https://joygurudevashram-birbhum-sangat.pages.dev/sitemap.xml
