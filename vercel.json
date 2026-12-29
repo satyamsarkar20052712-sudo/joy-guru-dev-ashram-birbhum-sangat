@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/",
+      "destination": "https://joygurudevashram-birbhum-sangat.pages.dev/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "destination": "https://joygurudevashram-birbhum-sangat.pages.dev/:path*",
       "permanent": true
